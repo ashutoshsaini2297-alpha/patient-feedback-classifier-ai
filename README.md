@@ -21,3 +21,8 @@ Use fictional or public data only. Do not upload patient identifiers, API keys o
 
 ## AI use
 Disclose the AI tools used and independently verify important outputs. Write the personal reflection after completing the work.
+
+
+## Expanded end-to-end project
+
+The repository now also contains **[Hospital Patient Feedback & Service Bottleneck Analyzer](./hospital-feedback-ai-analyzer/)**, a reproducible pipeline with a synthetic 20-record dataset, sentiment baseline, department ranking, charts, a NotebookLM-ready report, validation tests and GitHub Actions. See its folder README for run instructions and limitations.
